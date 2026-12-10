@@ -1,6 +1,6 @@
 # Hi, I'm Sommer Turner 👋
 
-**Backend-Focused Software Engineer · Builder · CS Student @ Colorado Technical University**
+**Backend-Focused Software Engineer · Builder · B.S. Computer Science, Colorado Technical University**
 
 *"Start with the real problem. Then build something thoughtful that helps solve it."*
 
@@ -8,7 +8,7 @@
 
 ## About Me
 
-I'm a Computer Science student specializing in Software Engineering, focused on backend development, automation, and building software that genuinely helps people.
+I'm a Computer Science graduate (Software Engineering) starting my M.S. in January 2027, focused on backend development, automation, and building software that genuinely helps people.
 
 Before narrowing my focus to software engineering, I spent years working in IT — diagnosing failures, troubleshooting complex systems, and supporting the people who depended on technology to get their work done. That experience gave me something I carry into every project: I think about **reliability**, **maintainability**, and the **real humans** on the other side of the code.
 
@@ -28,11 +28,13 @@ I see it as a system of people, processes, and technology — and I build with a
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 ![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual-studio-code&logoColor=white)
 
----
+## 🛡️ Ellentia: Governed, Local-First AI Assistant
+An AI assistant built to be trusted: actions fail closed and need human approval, retrieval and evaluation run against regression fixtures, and 176 automated tests back every change.
+
+Stack: Python · RAG · LLM orchestration · evaluation gates
 
 ## 🏗️ Currently Building: Hero Academy
-
-> *Learning should feel like agency, not punishment.*
+Learning should feel like agency, not punishment.
 
 Hero Academy is a private educational platform I'm building from the ground up — for my grandson and children like him.
 
@@ -62,7 +64,6 @@ It combines **mastery-based learning**, **game mechanics**, **progression system
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Sommer-T&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
 
 ![GitHub Streak](https://streak-stats.demolab.com/?user=Sommer-T&theme=tokyonight&hide_border=true)
 
@@ -84,3 +85,4 @@ Hero Academy is one expression of that vision. It won't be the last.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sommer-turner-17256110)
 [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/sommer2662)
+[![Portfolio](https://img.shields.io/badge/Portfolio-5865F2?style=for-the-badge&logo=GitHub&logoColor=purple)](https://sommer-t.github.io/SommerTurner.dev/)
